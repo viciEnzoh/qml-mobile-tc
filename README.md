@@ -38,10 +38,10 @@ In the following table, we report all the configurations used for the experiment
 
 | Parameter Category | Configuration |
 | :--- | :--- |
-| Optimization & Training | *Optimizer*: **<br>*Learning Rate*: **<br>*Loss Function*: **<br>*Max Epochs*: **<br>*Early Stopping*: **<br>*Validation Strategy*: ** |
-| Quantum Circuit Specs | *Number of qubits*: **<br>*Quantum Encoding Schemes*: **<br>*Ansatz*: **<br>*Ansatz Depth*: ** |
-| Simulation & Hardware | *Ideal Simulator*: **<br>*Noisy Backends*: **<br>*Number of shots*: ** |
-| Operational Evaluation | *Misuse Detection Metric*: **<br>*Attack Classification Metric*: **<br>*Time-to-Insight Deadlines (tau)*: **<br>*Calibration Metric*: ** |
+| Optimization & Training | *Optimizer*: *Adam*<br>*Learning Rate*: *0.001*<br>*Loss Function*: *Categorical Cross Entropy*<br>*Max Epochs*: *100*<br>*Early Stopping*: *Patience = 10 epochs*<br>*Evaluation Strategy*: *Held-out (training:test=80:20, training:validation=80:20)* |
+| QML Models Specs | *Number of qubits*: *4,5,6,7*<br>*Data Compressions*: *PCA, Dense, 1D-CNN, 2D-CNN, CNN+LSTM, TxFormer*<br>*Feature Maps*: *Amplitude (AMPe), Angle (ANGe), IQPe, QAOAe, RINGe, Waterfall (WFe)*<br>*Ansatze*: *Strongly Entangling Layers, Weakly Entangling Layers*<br>*Measurements schemes*: *Pauli, Paulix2, Probs* |
+| Simulation & Hardware | *Simulators*: *`default.qubit`, `default.mixed`, `aer.qiskit`*<br>*Noisy Channels*: *Amplitude Damping, Phase Damping, Bit Flip, Depolarizing Channel* <br>*Noisy Backends*: *Fake Lagos, Fake London*<br>*Number of shots*: *8, 64, 1024, 4096, 16894* |
+<!-- | Operational Evaluation | *Misuse Detection Metric*: **<br>*Attack Classification Metric*: **<br>*Time-to-Insight Deadlines (tau)*: **<br>*Calibration Metric*: ** | -->
 ---
 
 ## Example scripts
