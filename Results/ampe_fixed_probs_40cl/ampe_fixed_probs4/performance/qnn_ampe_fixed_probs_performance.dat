@@ -1,0 +1,3 @@
+qnn_ampe_fixed_probs	Accuracy	Macro_F-measure	G-mean	Macro_G-mean
+Fold_1	46.7371%	39.2561%	0.0000%	55.6646%
+Macro_total	46.7371% (+/- 0.0000%)	39.2561% (+/- 0.0000%)	0.0000% (+/- 0.0000%)	55.6646% (+/- 0.0000%)

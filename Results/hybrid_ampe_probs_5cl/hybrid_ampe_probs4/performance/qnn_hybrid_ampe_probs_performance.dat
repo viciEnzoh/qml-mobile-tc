@@ -1,0 +1,3 @@
+qnn_hybrid_ampe_probs	Accuracy	Macro_F-measure	G-mean	Macro_G-mean
+Fold_1	83.5249%	83.6442%	83.4250%	89.5176%
+Macro_total	83.5249% (+/- 0.0000%)	83.6442% (+/- 0.0000%)	83.4250% (+/- 0.0000%)	89.5176% (+/- 0.0000%)

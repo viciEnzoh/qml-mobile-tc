@@ -1,0 +1,3 @@
+lopez2017network_CNN_RNN_2a	Training_Accuracy	Training_Macro_F-measure	Training_G-mean	Training_Macro_G-mean
+Fold_1	93.0172%	93.2450%	93.4409%	95.8366%
+Macro_total	93.0172% (+/- 0.0000%)	93.2450% (+/- 0.0000%)	93.4409% (+/- 0.0000%)	95.8366% (+/- 0.0000%)

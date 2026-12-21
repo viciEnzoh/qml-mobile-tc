@@ -1,0 +1,127 @@
+[2025-05-27 10:07:36,261] [INFO] Commit SHA-1: 9b095d5adb8a8a01d3c204ee8aaf654e13f59c74
+[2025-05-27 10:07:36,262] [INFO] Dataset D1: ../../quantum-ml/data/mirage2019_LOPEZ_lopez_lopez_36P_4F_APP_xST_PAD_metadata.pickle
+[2025-05-27 10:07:36,650] [INFO] Recalculated MD5 of dataset D1: ac116f77511be551f74063003576f865
+[2025-05-27 10:07:37,067] [INFO] Results outdir: quantum_experiments/ampe_fixed_probs_40cl/ampe_fixed_probs3/LOPEZ_10P_APP
+[2025-05-27 10:07:37,068] [INFO] Custom configuration file: {'config': <_io.TextIOWrapper name='./framework1_MM/config_Spark.ini' mode='r' encoding='UTF-8'>}
+[2025-05-27 10:07:37,070] [INFO] Starting datasets deserialization
+[2025-05-27 10:07:39,185] [DEBUG] Dataset ../../quantum-ml/data/mirage2019_LOPEZ_lopez_lopez_36P_4F_APP_xST_PAD_metadata.pickle deserialized
+[2025-05-27 10:07:39,185] [INFO] Ending datasets deserialization
+[2025-05-27 10:07:39,186] [INFO] qnn_ampe_fixed_probs: Starting execution of stratified cross validation
+[2025-05-27 10:07:39,202] [INFO] stratified_cross_validation: Starting fold 1 execution
+[2025-05-27 10:07:39,365] [INFO] Starting execution of AmpE (probs) approach
+[2025-05-27 10:07:39,527] [INFO] AmpE (probs): Sequential model built
+[2025-05-27 10:07:39,549] [INFO] AmpE (probs): Sequential model compiled with crossentropy loss function and Adam optimizer
+[2025-05-28 05:20:12,645] [INFO] AmpE (probs): Training phase completed
+[2025-05-28 05:26:52,509] [ERROR] compute_g_mean: zero-recall obtained, class Google Drive has no sample correctly classified.
+[2025-05-28 05:26:52,510] [ERROR] compute_g_mean: zero-recall obtained, class Groupon has no sample correctly classified.
+[2025-05-28 05:26:52,510] [ERROR] compute_g_mean: zero-recall obtained, class Hangouts has no sample correctly classified.
+[2025-05-28 05:26:52,511] [ERROR] compute_g_mean: zero-recall obtained, class Pinterest has no sample correctly classified.
+[2025-05-28 05:26:52,511] [ERROR] compute_g_mean: zero-recall obtained, class Uber has no sample correctly classified.
+[2025-05-28 05:26:52,511] [ERROR] compute_g_mean: zero-recall obtained, class Viber has no sample correctly classified.
+[2025-05-28 05:26:54,684] [ERROR] compute_g_mean: zero-recall obtained, class Reddit has no sample correctly classified.
+[2025-05-28 05:26:54,685] [ERROR] compute_g_mean: zero-recall obtained, class SoundCloud has no sample correctly classified.
+[2025-05-28 05:26:54,685] [ERROR] compute_g_mean: zero-recall obtained, class Spotify has no sample correctly classified.
+[2025-05-28 05:26:54,686] [ERROR] compute_g_mean: zero-recall obtained, class ilMeteo has no sample correctly classified.
+[2025-05-28 05:28:32,642] [ERROR] compute_g_mean: zero-recall obtained, class Google Drive has no sample correctly classified.
+[2025-05-28 05:28:32,643] [ERROR] compute_g_mean: zero-recall obtained, class Groupon has no sample correctly classified.
+[2025-05-28 05:28:32,643] [ERROR] compute_g_mean: zero-recall obtained, class Hangouts has no sample correctly classified.
+[2025-05-28 05:28:32,643] [ERROR] compute_g_mean: zero-recall obtained, class Pinterest has no sample correctly classified.
+[2025-05-28 05:28:32,643] [ERROR] compute_g_mean: zero-recall obtained, class Uber has no sample correctly classified.
+[2025-05-28 05:28:32,643] [ERROR] compute_g_mean: zero-recall obtained, class Viber has no sample correctly classified.
+[2025-05-28 05:30:08,271] [ERROR] compute_g_mean: zero-recall obtained, class Google Drive has no sample correctly classified.
+[2025-05-28 05:30:08,271] [ERROR] compute_g_mean: zero-recall obtained, class Groupon has no sample correctly classified.
+[2025-05-28 05:30:08,271] [ERROR] compute_g_mean: zero-recall obtained, class Hangouts has no sample correctly classified.
+[2025-05-28 05:30:08,271] [ERROR] compute_g_mean: zero-recall obtained, class Pinterest has no sample correctly classified.
+[2025-05-28 05:30:08,271] [ERROR] compute_g_mean: zero-recall obtained, class Uber has no sample correctly classified.
+[2025-05-28 05:30:08,272] [ERROR] compute_g_mean: zero-recall obtained, class Viber has no sample correctly classified.
+[2025-05-28 05:31:17,738] [ERROR] compute_g_mean: zero-recall obtained, class Google Drive has no sample correctly classified.
+[2025-05-28 05:31:17,739] [ERROR] compute_g_mean: zero-recall obtained, class Groupon has no sample correctly classified.
+[2025-05-28 05:31:17,739] [ERROR] compute_g_mean: zero-recall obtained, class Hangouts has no sample correctly classified.
+[2025-05-28 05:31:17,739] [ERROR] compute_g_mean: zero-recall obtained, class Pinterest has no sample correctly classified.
+[2025-05-28 05:31:17,739] [ERROR] compute_g_mean: zero-recall obtained, class TripAdvisor has no sample correctly classified.
+[2025-05-28 05:31:17,739] [ERROR] compute_g_mean: zero-recall obtained, class Tumblr has no sample correctly classified.
+[2025-05-28 05:31:17,740] [ERROR] compute_g_mean: zero-recall obtained, class Uber has no sample correctly classified.
+[2025-05-28 05:31:17,740] [ERROR] compute_g_mean: zero-recall obtained, class Viber has no sample correctly classified.
+[2025-05-28 05:32:08,742] [ERROR] compute_g_mean: zero-recall obtained, class Flipboard has no sample correctly classified.
+[2025-05-28 05:32:08,743] [ERROR] compute_g_mean: zero-recall obtained, class Google Drive has no sample correctly classified.
+[2025-05-28 05:32:08,743] [ERROR] compute_g_mean: zero-recall obtained, class Groupon has no sample correctly classified.
+[2025-05-28 05:32:08,743] [ERROR] compute_g_mean: zero-recall obtained, class Hangouts has no sample correctly classified.
+[2025-05-28 05:32:08,743] [ERROR] compute_g_mean: zero-recall obtained, class Pinterest has no sample correctly classified.
+[2025-05-28 05:32:08,743] [ERROR] compute_g_mean: zero-recall obtained, class TripAdvisor has no sample correctly classified.
+[2025-05-28 05:32:08,743] [ERROR] compute_g_mean: zero-recall obtained, class Tumblr has no sample correctly classified.
+[2025-05-28 05:32:08,743] [ERROR] compute_g_mean: zero-recall obtained, class Uber has no sample correctly classified.
+[2025-05-28 05:32:08,743] [ERROR] compute_g_mean: zero-recall obtained, class Viber has no sample correctly classified.
+[2025-05-28 05:32:49,459] [ERROR] compute_g_mean: zero-recall obtained, class 8 Ball Pool has no sample correctly classified.
+[2025-05-28 05:32:49,460] [ERROR] compute_g_mean: zero-recall obtained, class Flipboard has no sample correctly classified.
+[2025-05-28 05:32:49,460] [ERROR] compute_g_mean: zero-recall obtained, class FourSquare has no sample correctly classified.
+[2025-05-28 05:32:49,460] [ERROR] compute_g_mean: zero-recall obtained, class Google Drive has no sample correctly classified.
+[2025-05-28 05:32:49,460] [ERROR] compute_g_mean: zero-recall obtained, class Groupon has no sample correctly classified.
+[2025-05-28 05:32:49,460] [ERROR] compute_g_mean: zero-recall obtained, class Hangouts has no sample correctly classified.
+[2025-05-28 05:32:49,461] [ERROR] compute_g_mean: zero-recall obtained, class Pinterest has no sample correctly classified.
+[2025-05-28 05:32:49,461] [ERROR] compute_g_mean: zero-recall obtained, class Reddit has no sample correctly classified.
+[2025-05-28 05:32:49,461] [ERROR] compute_g_mean: zero-recall obtained, class TripAdvisor has no sample correctly classified.
+[2025-05-28 05:32:49,461] [ERROR] compute_g_mean: zero-recall obtained, class Tumblr has no sample correctly classified.
+[2025-05-28 05:32:49,461] [ERROR] compute_g_mean: zero-recall obtained, class Uber has no sample correctly classified.
+[2025-05-28 05:32:49,461] [ERROR] compute_g_mean: zero-recall obtained, class Viber has no sample correctly classified.
+[2025-05-28 05:33:20,227] [ERROR] compute_g_mean: zero-recall obtained, class 8 Ball Pool has no sample correctly classified.
+[2025-05-28 05:33:20,228] [ERROR] compute_g_mean: zero-recall obtained, class Flipboard has no sample correctly classified.
+[2025-05-28 05:33:20,228] [ERROR] compute_g_mean: zero-recall obtained, class FourSquare has no sample correctly classified.
+[2025-05-28 05:33:20,228] [ERROR] compute_g_mean: zero-recall obtained, class Google Drive has no sample correctly classified.
+[2025-05-28 05:33:20,228] [ERROR] compute_g_mean: zero-recall obtained, class Groupon has no sample correctly classified.
+[2025-05-28 05:33:20,228] [ERROR] compute_g_mean: zero-recall obtained, class Hangouts has no sample correctly classified.
+[2025-05-28 05:33:20,228] [ERROR] compute_g_mean: zero-recall obtained, class OneFootball has no sample correctly classified.
+[2025-05-28 05:33:20,228] [ERROR] compute_g_mean: zero-recall obtained, class Pinterest has no sample correctly classified.
+[2025-05-28 05:33:20,228] [ERROR] compute_g_mean: zero-recall obtained, class Reddit has no sample correctly classified.
+[2025-05-28 05:33:20,228] [ERROR] compute_g_mean: zero-recall obtained, class TripAdvisor has no sample correctly classified.
+[2025-05-28 05:33:20,228] [ERROR] compute_g_mean: zero-recall obtained, class Tumblr has no sample correctly classified.
+[2025-05-28 05:33:20,228] [ERROR] compute_g_mean: zero-recall obtained, class Uber has no sample correctly classified.
+[2025-05-28 05:33:20,228] [ERROR] compute_g_mean: zero-recall obtained, class Viber has no sample correctly classified.
+[2025-05-28 05:33:43,748] [ERROR] compute_g_mean: zero-recall obtained, class 8 Ball Pool has no sample correctly classified.
+[2025-05-28 05:33:43,750] [ERROR] compute_g_mean: zero-recall obtained, class Booking has no sample correctly classified.
+[2025-05-28 05:33:43,750] [ERROR] compute_g_mean: zero-recall obtained, class Flipboard has no sample correctly classified.
+[2025-05-28 05:33:43,750] [ERROR] compute_g_mean: zero-recall obtained, class FourSquare has no sample correctly classified.
+[2025-05-28 05:33:43,750] [ERROR] compute_g_mean: zero-recall obtained, class Hangouts has no sample correctly classified.
+[2025-05-28 05:33:43,750] [ERROR] compute_g_mean: zero-recall obtained, class Linkedin has no sample correctly classified.
+[2025-05-28 05:33:43,750] [ERROR] compute_g_mean: zero-recall obtained, class Musixmatch has no sample correctly classified.
+[2025-05-28 05:33:43,751] [ERROR] compute_g_mean: zero-recall obtained, class OneDrive has no sample correctly classified.
+[2025-05-28 05:33:43,751] [ERROR] compute_g_mean: zero-recall obtained, class Pinterest has no sample correctly classified.
+[2025-05-28 05:33:43,751] [ERROR] compute_g_mean: zero-recall obtained, class Telegram has no sample correctly classified.
+[2025-05-28 05:33:43,751] [ERROR] compute_g_mean: zero-recall obtained, class Trello has no sample correctly classified.
+[2025-05-28 05:33:43,751] [ERROR] compute_g_mean: zero-recall obtained, class TripAdvisor has no sample correctly classified.
+[2025-05-28 05:33:43,751] [ERROR] compute_g_mean: zero-recall obtained, class Tumblr has no sample correctly classified.
+[2025-05-28 05:33:43,752] [ERROR] compute_g_mean: zero-recall obtained, class Twitter has no sample correctly classified.
+[2025-05-28 05:33:43,752] [ERROR] compute_g_mean: zero-recall obtained, class Viber has no sample correctly classified.
+[2025-05-28 05:33:43,752] [ERROR] compute_g_mean: zero-recall obtained, class Youtube has no sample correctly classified.
+[2025-05-28 05:34:01,639] [ERROR] compute_g_mean: zero-recall obtained, class 8 Ball Pool has no sample correctly classified.
+[2025-05-28 05:34:01,640] [ERROR] compute_g_mean: zero-recall obtained, class Booking has no sample correctly classified.
+[2025-05-28 05:34:01,640] [ERROR] compute_g_mean: zero-recall obtained, class Duolingo has no sample correctly classified.
+[2025-05-28 05:34:01,640] [ERROR] compute_g_mean: zero-recall obtained, class Flipboard has no sample correctly classified.
+[2025-05-28 05:34:01,640] [ERROR] compute_g_mean: zero-recall obtained, class FourSquare has no sample correctly classified.
+[2025-05-28 05:34:01,640] [ERROR] compute_g_mean: zero-recall obtained, class Hangouts has no sample correctly classified.
+[2025-05-28 05:34:01,640] [ERROR] compute_g_mean: zero-recall obtained, class Linkedin has no sample correctly classified.
+[2025-05-28 05:34:01,640] [ERROR] compute_g_mean: zero-recall obtained, class Musixmatch has no sample correctly classified.
+[2025-05-28 05:34:01,640] [ERROR] compute_g_mean: zero-recall obtained, class OneDrive has no sample correctly classified.
+[2025-05-28 05:34:01,641] [ERROR] compute_g_mean: zero-recall obtained, class Pinterest has no sample correctly classified.
+[2025-05-28 05:34:01,641] [ERROR] compute_g_mean: zero-recall obtained, class Telegram has no sample correctly classified.
+[2025-05-28 05:34:01,641] [ERROR] compute_g_mean: zero-recall obtained, class Trello has no sample correctly classified.
+[2025-05-28 05:34:01,641] [ERROR] compute_g_mean: zero-recall obtained, class TripAdvisor has no sample correctly classified.
+[2025-05-28 05:34:01,641] [ERROR] compute_g_mean: zero-recall obtained, class Tumblr has no sample correctly classified.
+[2025-05-28 05:34:01,641] [ERROR] compute_g_mean: zero-recall obtained, class Viber has no sample correctly classified.
+[2025-05-28 05:34:01,641] [ERROR] compute_g_mean: zero-recall obtained, class Wish has no sample correctly classified.
+[2025-05-28 05:34:14,939] [ERROR] compute_g_mean: zero-recall obtained, class Amazon has no sample correctly classified.
+[2025-05-28 05:34:14,939] [ERROR] compute_g_mean: zero-recall obtained, class Dropbox has no sample correctly classified.
+[2025-05-28 05:34:14,939] [ERROR] compute_g_mean: zero-recall obtained, class Facebook has no sample correctly classified.
+[2025-05-28 05:34:14,940] [ERROR] compute_g_mean: zero-recall obtained, class Flipboard has no sample correctly classified.
+[2025-05-28 05:34:14,940] [ERROR] compute_g_mean: zero-recall obtained, class Instagram has no sample correctly classified.
+[2025-05-28 05:34:14,940] [ERROR] compute_g_mean: zero-recall obtained, class Messenger has no sample correctly classified.
+[2025-05-28 05:34:14,940] [ERROR] compute_g_mean: zero-recall obtained, class Reddit has no sample correctly classified.
+[2025-05-28 05:34:14,940] [ERROR] compute_g_mean: zero-recall obtained, class Skype has no sample correctly classified.
+[2025-05-28 05:34:14,940] [ERROR] compute_g_mean: zero-recall obtained, class Slither.io has no sample correctly classified.
+[2025-05-28 05:34:14,940] [ERROR] compute_g_mean: zero-recall obtained, class Subito has no sample correctly classified.
+[2025-05-28 05:34:14,940] [ERROR] compute_g_mean: zero-recall obtained, class Telegram has no sample correctly classified.
+[2025-05-28 05:34:14,940] [ERROR] compute_g_mean: zero-recall obtained, class TripAdvisor has no sample correctly classified.
+[2025-05-28 05:34:22,089] [ERROR] compute_g_mean: zero-recall obtained, class Hangouts has no sample correctly classified.
+[2025-05-28 05:34:22,105] [INFO] AmpE (probs): Test phase completed
+[2025-05-28 05:34:22,105] [INFO] Ending execution of AmpE (probs) approach
+[2025-05-28 05:34:27,115] [INFO] stratified_cross_validation: Ending fold 1 execution
+[2025-05-28 05:34:27,563] [INFO] qnn_ampe_fixed_probs: Ending execution of stratified cross validation

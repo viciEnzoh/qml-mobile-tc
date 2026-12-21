@@ -1,0 +1,18 @@
+[2025-04-18 09:06:35,501] [INFO] Commit SHA-1: 1cab233fbe87ba05dd57d739930c4f3d5ac2cd80
+[2025-04-18 09:06:35,502] [INFO] Dataset D1: ../../quantum-ml/data/mirage2019_LOPEZ_lopez_lopez_36P_4F_APP_xST_PAD_metadata.pickle
+[2025-04-18 09:06:35,915] [INFO] Recalculated MD5 of dataset D1: ac116f77511be551f74063003576f865
+[2025-04-18 09:06:36,290] [INFO] Results outdir: quantum_experiments/hybrid_40cl/hybrid2/LOPEZ_10P_APP
+[2025-04-18 09:06:36,290] [INFO] Custom configuration file: {'config': <_io.TextIOWrapper name='./framework1_MM/config_Spark.ini' mode='r' encoding='UTF-8'>}
+[2025-04-18 09:06:36,292] [INFO] Starting datasets deserialization
+[2025-04-18 09:06:37,931] [DEBUG] Dataset ../../quantum-ml/data/mirage2019_LOPEZ_lopez_lopez_36P_4F_APP_xST_PAD_metadata.pickle deserialized
+[2025-04-18 09:06:37,932] [INFO] Ending datasets deserialization
+[2025-04-18 09:06:37,932] [INFO] lopez2017network_CNN_RNN_2a: Starting execution of stratified cross validation
+[2025-04-18 09:06:37,947] [INFO] stratified_cross_validation: Starting fold 1 execution
+[2025-04-18 09:06:38,074] [INFO] Starting execution of lopez2017network_CNN_RNN_2a approach
+[2025-04-18 09:06:38,552] [INFO] lopez2017network_CNN_RNN_2a: Sequential model built
+[2025-04-18 09:06:38,564] [INFO] lopez2017network_CNN_RNN_2a: Sequential model compiled with crossentropy loss function and Adam optimizer
+[2025-04-18 09:43:04,048] [INFO] lopez2017network_CNN_RNN_2a: Training phase completed
+[2025-04-18 09:49:47,317] [INFO] lopez2017network_CNN_RNN_2a: Test phase completed
+[2025-04-18 09:49:47,319] [INFO] Ending execution of lopez2017network_CNN_RNN_2a approach
+[2025-04-18 09:49:58,842] [INFO] stratified_cross_validation: Ending fold 1 execution
+[2025-04-18 09:50:00,048] [INFO] lopez2017network_CNN_RNN_2a: Ending execution of stratified cross validation

@@ -1,0 +1,22 @@
+[2025-07-30 08:25:25,389] [INFO] Commit SHA-1: 16066f622804b9334865293d57d711c3b4776eaf
+[2025-07-30 08:25:25,389] [INFO] Dataset D1: ../../quantum-ml/data/mirage2019_LOPEZ_lopez_lopez_36P_4F_APP_xST_PAD_metadata.pickle
+[2025-07-30 08:25:25,756] [INFO] Recalculated MD5 of dataset D1: ac116f77511be551f74063003576f865
+[2025-07-30 08:25:26,119] [INFO] Results outdir: quantum_experiments/ampe_fixed_probs_5cl/ampe_fixed_probs5/LOPEZ_10P_APP
+[2025-07-30 08:25:26,119] [INFO] Custom configuration file: {'config': <_io.TextIOWrapper name='./framework1_MM/config_Spark.ini' mode='r' encoding='UTF-8'>}
+[2025-07-30 08:25:26,121] [INFO] Starting datasets deserialization
+[2025-07-30 08:25:27,653] [DEBUG] Dataset ../../quantum-ml/data/mirage2019_LOPEZ_lopez_lopez_36P_4F_APP_xST_PAD_metadata.pickle deserialized
+[2025-07-30 08:25:27,653] [INFO] Ending datasets deserialization
+[2025-07-30 08:25:27,654] [INFO] qnn_ampe_fixed_probs: Starting execution of stratified cross validation
+[2025-07-30 08:25:27,668] [INFO] stratified_cross_validation: Starting fold 1 execution
+[2025-07-30 08:25:27,709] [INFO] Starting execution of AmpE (probs) approach
+[2025-07-30 08:25:27,813] [INFO] AmpE (probs): Sequential model built
+[2025-07-30 08:25:27,825] [INFO] AmpE (probs): Sequential model compiled with crossentropy loss function and Adam optimizer
+[2025-07-30 10:36:31,274] [INFO] AmpE (probs): Training phase completed
+[2025-07-30 10:43:56,367] [ERROR] compute_g_mean: zero-recall obtained, class Amazon has no sample correctly classified.
+[2025-07-30 10:44:10,407] [ERROR] compute_g_mean: zero-recall obtained, class Amazon has no sample correctly classified.
+[2025-07-30 10:44:19,406] [ERROR] compute_g_mean: zero-recall obtained, class Amazon has no sample correctly classified.
+[2025-07-30 10:44:24,548] [ERROR] compute_g_mean: zero-recall obtained, class Amazon has no sample correctly classified.
+[2025-07-30 10:44:24,557] [INFO] AmpE (probs): Test phase completed
+[2025-07-30 10:44:24,557] [INFO] Ending execution of AmpE (probs) approach
+[2025-07-30 10:44:25,474] [INFO] stratified_cross_validation: Ending fold 1 execution
+[2025-07-30 10:44:25,560] [INFO] qnn_ampe_fixed_probs: Ending execution of stratified cross validation

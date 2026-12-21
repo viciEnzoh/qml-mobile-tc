@@ -1,0 +1,26 @@
+[2025-07-30 19:41:19,556] [INFO] Commit SHA-1: 5d23e53728ff12d6f36573d8942630e9384c04d8
+[2025-07-30 19:41:19,557] [INFO] Dataset D1: ../../quantum-ml/data/mirage2019_LOPEZ_lopez_lopez_36P_4F_APP_xST_PAD_metadata.pickle
+[2025-07-30 19:41:19,919] [INFO] Recalculated MD5 of dataset D1: ac116f77511be551f74063003576f865
+[2025-07-30 19:41:20,281] [INFO] Results outdir: quantum_experiments/hybrid_ampe_probs_40cl/hybrid_ampe_probs4/LOPEZ_10P_APP
+[2025-07-30 19:41:20,281] [INFO] Custom configuration file: {'config': <_io.TextIOWrapper name='./framework1_MM/config_Spark.ini' mode='r' encoding='UTF-8'>}
+[2025-07-30 19:41:20,282] [INFO] Starting datasets deserialization
+[2025-07-30 19:41:21,770] [DEBUG] Dataset ../../quantum-ml/data/mirage2019_LOPEZ_lopez_lopez_36P_4F_APP_xST_PAD_metadata.pickle deserialized
+[2025-07-30 19:41:21,770] [INFO] Ending datasets deserialization
+[2025-07-30 19:41:21,771] [INFO] qnn_hybrid_ampe_probs: Starting execution of stratified cross validation
+[2025-07-30 19:41:21,785] [INFO] stratified_cross_validation: Starting fold 1 execution
+[2025-07-30 19:41:21,935] [INFO] Starting execution of HYBRID AmpE (probs) approach
+[2025-07-30 19:41:22,682] [INFO] HYBRID AmpE (probs): Sequential model built
+[2025-07-30 19:41:22,694] [INFO] HYBRID AmpE (probs): Sequential model compiled with crossentropy loss function and Adam optimizer
+[2025-07-31 18:58:36,226] [INFO] HYBRID AmpE (probs): Training phase completed
+[2025-07-31 19:21:49,193] [ERROR] compute_g_mean: zero-recall obtained, class Uber has no sample correctly classified.
+[2025-07-31 19:23:11,557] [ERROR] compute_g_mean: zero-recall obtained, class Uber has no sample correctly classified.
+[2025-07-31 19:24:26,189] [ERROR] compute_g_mean: zero-recall obtained, class Google Drive has no sample correctly classified.
+[2025-07-31 19:24:26,190] [ERROR] compute_g_mean: zero-recall obtained, class Uber has no sample correctly classified.
+[2025-07-31 19:25:30,202] [ERROR] compute_g_mean: zero-recall obtained, class Google Drive has no sample correctly classified.
+[2025-07-31 19:25:30,203] [ERROR] compute_g_mean: zero-recall obtained, class Hangouts has no sample correctly classified.
+[2025-07-31 19:25:30,203] [ERROR] compute_g_mean: zero-recall obtained, class Uber has no sample correctly classified.
+[2025-07-31 19:25:30,203] [ERROR] compute_g_mean: zero-recall obtained, class Viber has no sample correctly classified.
+[2025-07-31 19:25:30,236] [INFO] HYBRID AmpE (probs): Test phase completed
+[2025-07-31 19:25:30,236] [INFO] Ending execution of HYBRID AmpE (probs)
+[2025-07-31 19:25:35,516] [INFO] stratified_cross_validation: Ending fold 1 execution
+[2025-07-31 19:25:36,311] [INFO] qnn_hybrid_ampe_probs: Ending execution of stratified cross validation

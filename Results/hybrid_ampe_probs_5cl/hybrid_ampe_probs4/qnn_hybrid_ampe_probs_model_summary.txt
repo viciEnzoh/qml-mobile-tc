@@ -1,0 +1,35 @@
+Model: "qnn_hybrid_ampe_probs"
+_________________________________________________________________
+ Layer (type)                Output Shape              Param #   
+=================================================================
+ conv2d (Conv2D)             (None, 7, 3, 32)          288       
+                                                                 
+ batch_normalization (Batch  (None, 7, 3, 32)          128       
+ Normalization)                                                  
+                                                                 
+ conv2d_1 (Conv2D)           (None, 4, 2, 64)          16448     
+                                                                 
+ batch_normalization_1 (Bat  (None, 4, 2, 64)          256       
+ chNormalization)                                                
+                                                                 
+ reshape (Reshape)           (None, 2, 256)            0         
+                                                                 
+ lstm (LSTM)                 (None, 100)               142800    
+                                                                 
+ dropout (Dropout)           (None, 100)               0         
+                                                                 
+ dense (Dense)               (None, 100)               10100     
+                                                                 
+ dropout_1 (Dropout)         (None, 100)               0         
+                                                                 
+ dense_1 (Dense)             (None, 32)                3232      
+                                                                 
+ keras_layer (KerasLayer)    (None, 32)                45        
+                                                                 
+ dense_2 (Dense)             (None, 5)                 165       
+                                                                 
+=================================================================
+Total params: 173462 (677.59 KB)
+Trainable params: 173270 (676.84 KB)
+Non-trainable params: 192 (768.00 Byte)
+_________________________________________________________________

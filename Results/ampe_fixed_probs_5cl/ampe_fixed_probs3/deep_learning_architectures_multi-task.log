@@ -1,0 +1,18 @@
+[2025-07-30 08:24:24,566] [INFO] Commit SHA-1: 16066f622804b9334865293d57d711c3b4776eaf
+[2025-07-30 08:24:24,566] [INFO] Dataset D1: ../../quantum-ml/data/mirage2019_LOPEZ_lopez_lopez_36P_4F_APP_xST_PAD_metadata.pickle
+[2025-07-30 08:24:24,930] [INFO] Recalculated MD5 of dataset D1: ac116f77511be551f74063003576f865
+[2025-07-30 08:24:25,294] [INFO] Results outdir: quantum_experiments/ampe_fixed_probs_5cl/ampe_fixed_probs3/LOPEZ_10P_APP
+[2025-07-30 08:24:25,294] [INFO] Custom configuration file: {'config': <_io.TextIOWrapper name='./framework1_MM/config_Spark.ini' mode='r' encoding='UTF-8'>}
+[2025-07-30 08:24:25,295] [INFO] Starting datasets deserialization
+[2025-07-30 08:24:26,771] [DEBUG] Dataset ../../quantum-ml/data/mirage2019_LOPEZ_lopez_lopez_36P_4F_APP_xST_PAD_metadata.pickle deserialized
+[2025-07-30 08:24:26,772] [INFO] Ending datasets deserialization
+[2025-07-30 08:24:26,772] [INFO] qnn_ampe_fixed_probs: Starting execution of stratified cross validation
+[2025-07-30 08:24:26,787] [INFO] stratified_cross_validation: Starting fold 1 execution
+[2025-07-30 08:24:26,828] [INFO] Starting execution of AmpE (probs) approach
+[2025-07-30 08:24:26,933] [INFO] AmpE (probs): Sequential model built
+[2025-07-30 08:24:26,944] [INFO] AmpE (probs): Sequential model compiled with crossentropy loss function and Adam optimizer
+[2025-07-30 14:32:52,624] [INFO] AmpE (probs): Training phase completed
+[2025-07-30 14:39:23,048] [INFO] AmpE (probs): Test phase completed
+[2025-07-30 14:39:23,048] [INFO] Ending execution of AmpE (probs) approach
+[2025-07-30 14:39:23,670] [INFO] stratified_cross_validation: Ending fold 1 execution
+[2025-07-30 14:39:23,725] [INFO] qnn_ampe_fixed_probs: Ending execution of stratified cross validation

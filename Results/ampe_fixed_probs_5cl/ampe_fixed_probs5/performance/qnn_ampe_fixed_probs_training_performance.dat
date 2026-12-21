@@ -1,0 +1,3 @@
+qnn_ampe_fixed_probs	Training_Accuracy	Training_Macro_F-measure	Training_G-mean	Training_Macro_G-mean
+Fold_1	65.0287%	63.8635%	63.0638%	76.2665%
+Macro_total	65.0287% (+/- 0.0000%)	63.8635% (+/- 0.0000%)	63.0638% (+/- 0.0000%)	76.2665% (+/- 0.0000%)
