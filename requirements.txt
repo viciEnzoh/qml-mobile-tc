@@ -1,0 +1,13 @@
+autoray==0.6.12
+imbalanced-learn==0.12.3
+numpy==1.23.5
+PennyLane==0.37.0
+PennyLane-Lightning==0.40.0
+PennyLane-qiskit==0.37.0
+qiskit==1.2.4
+qiskit-aer==0.15.1
+qiskit-ibm-runtime==0.29.1
+scikit-learn==1.6.1
+scipy==1.8.0
+tensorflow==2.14.0
+threadpoolctl==3.6.0

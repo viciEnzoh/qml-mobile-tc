@@ -30,6 +30,8 @@ source q_venv/bin/activate
 pip install -r requirements.txt
 ```
 
+(Tested on Linux (x86_64) with **Python 3.10**.)
+
 Then, go in the **`Scripts`** folder and launch the wished script.
 
 ## Info for reproducibility
@@ -47,14 +49,37 @@ In the following table, we report all the configurations used for the experiment
 ## Example scripts
 
 - **`qml_train_and_test.py`** — Train and evaluate a DL/QML model.
-```bash
-  python3 qml_train_and_test.py
-```
+
+  - Training a AMPe (Dense) in EASY scenario.
+  ```bash
+  python3 qml_train_and_test.py --dataset ../Datasets/mirage2019.pickle --outdir ../Results/TEST --encoder dense --feature-map ampe --ansatz sel --measurement probs --num-classes 5 --epochs 50
+  ```
+
+  - Training a CNN+LSTM in HARD scenario.
+  ```bash
+  python3 qml_train_and_test.py --dataset ../Datasets/mirage2019.pickle --outdir ../Results/TEST --classical --encoder cnnlstm --num-classes 40 --epochs 50
+  ```
 
 - **`qml_load_and_test.py`** — Evaluate a pre-trained stored model.
-```bash
-  python3 qml_load_and_test.py
-```
+  - Evaluating an AMPe (Dense) in EASY scenario on a Noiseless simulator.
+  ```bash
+  python qml_load_and_test.py --run-dir /home/vincenzo/qml-mobile-tc/Results/AmpeDense_SEL_Probs_Q5_L3_10x4_C5_1 --dataset ../mirage2019.pickle --outdir ../Results/TEST_load
+  ```
+
+  - Evaluating an AMPe (Dense) in EASY scenario on a Noiseless simulator (finite-shot).
+  ```bash
+  python qml_load_and_test.py --run-dir /home/vincenzo/qml-mobile-tc/Results/AmpeDense_SEL_Probs_Q5_L3_10x4_C5_1 --dataset ../mirage2019.pickle --outdir ../Results/TEST_load --backend default.qubit --shots 1024
+  ```
+
+  - Evaluating an AMPe (Dense) in EASY scenario on a Noisy simulator (Fake Backend: Fake London).
+  ```bash
+  python qml_load_and_test.py --run-dir /home/vincenzo/qml-mobile-tc/Results/AmpeDense_SEL_Probs_Q5_L3_10x4_C5_1 --dataset ../mirage2019.pickle --outdir ../Results/TEST_load --backend fake_london --shots 1024
+  ```
+
+  - Evaluating an AMPe (Dense) in EASY scenario on a Noisy simulator (Noisy Channel: Amplitude Damping).
+  ```bash
+  python qml_load_and_test.py --run-dir /home/vincenzo/qml-mobile-tc/Results/AmpeDense_SEL_Probs_Q5_L3_10x4_C5_1 --dataset ../mirage2019.pickle --outdir ../Results/TEST_load --amplitude-damping 0.05
+  ```
 
 ## License
 
