@@ -1,6 +1,9 @@
 autoray==0.6.12
 imbalanced-learn==0.12.3
+ipykernel==6.29.5
+matplotlib==3.9.4
 numpy==1.23.5
+pandas==2.2.3
 PennyLane==0.37.0
 PennyLane-Lightning==0.40.0
 PennyLane-qiskit==0.37.0
@@ -9,5 +12,6 @@ qiskit-aer==0.15.1
 qiskit-ibm-runtime==0.29.1
 scikit-learn==1.6.1
 scipy==1.8.0
+seaborn==0.13.2
 tensorflow==2.14.0
 threadpoolctl==3.6.0
